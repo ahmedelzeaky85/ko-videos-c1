@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-c1-day04-s01",
+   "ko": "좋은 리더는 경청합니다.",
+   "ar": "القائد الكويس بيسمع",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-c1-day04-s02",
+   "ko": "결정을 내릴 때 근거를 설명합니다.",
+   "ar": "وقت القرار بيشرح أسبابه",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-c1-day04-s03",
+   "ko": "책임을 회피하지 않습니다.",
+   "ar": "مش بيهرب من المسؤولية",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-c1-day04-s04",
+   "ko": "실패를 팀의 탓으로 돌리지 않습니다.",
+   "ar": "مش بيرمي الفشل على الفريق",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-c1-day04-s05",
+   "ko": "구성원의 의견을 존중합니다.",
+   "ar": "بيحترم رأي الفريق",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-c1-day04-s06",
+   "ko": "비전을 명확하게 제시해야 합니다.",
+   "ar": "لازم يعرض الرؤية بوضوح",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-c1-day04-s07",
+   "ko": "목표를 구체적으로 나눕니다.",
+   "ar": "بيقسم الأهداف بشكل محدد",
+   "bytes": 21504
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-c1-day04-s08",
+   "ko": "역할을 분명히 정합니다.",
+   "ar": "بيحدد الأدوار بوضوح",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-c1-day04-s09",
+   "ko": "권한을 위임할 줄 알아야 합니다.",
+   "ar": "لازم يعرف يفوّض الصلاحيات",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-c1-day04-s10",
+   "ko": "신뢰를 바탕으로 위임합니다.",
+   "ar": "التفويض بيبقى على أساس الثقة",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "ko-c1-day04-s11",
+   "ko": "갈등을 중재하는 능력도 필요합니다.",
+   "ar": "محتاج مهارة حل الخلافات كمان",
+   "bytes": 89664
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "ko-c1-day04-s12",
+   "ko": "감정 조절이 중요합니다.",
+   "ar": "التحكم في المشاعر مهم",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "ko-c1-day04-s13",
+   "ko": "위기에서 침착함을 유지해야 합니다.",
+   "ar": "في الأزمات لازم يفضل هادي",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "ko-c1-day04-s14",
+   "ko": "리더십은 직급이 아니라 행동입니다.",
+   "ar": "القيادة مش منصب، القيادة سلوك",
+   "bytes": 33984
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "ko-c1-day04-s15",
+   "ko": "저는 책임지는 태도를 배우고 있습니다.",
+   "ar": "أنا بتعلم أتحمل المسؤولية",
+   "bytes": 28224
+  }
+ ]
+}
