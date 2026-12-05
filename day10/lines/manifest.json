@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "ko-c1-day10-s01",
+   "ko": "복지 정책은 필요하지만 설계가 중요합니다.",
+   "ar": "سياسات الرفاه ضرورية بس التصميم مهم",
+   "bytes": 32448
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "ko-c1-day10-s02",
+   "ko": "지원이 정말 필요한 사람에게 가야 합니다.",
+   "ar": "الدعم لازم يوصل لمين محتاجه فعلاً",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "ko-c1-day10-s03",
+   "ko": "선별 기준이 명확해야 합니다.",
+   "ar": "معايير الاختيار لازم تكون واضحة",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "ko-c1-day10-s04",
+   "ko": "부정 수급을 막아야 합니다.",
+   "ar": "لازم نمنع الاستفادة بالغلط",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "ko-c1-day10-s05",
+   "ko": "행정 절차는 간단해야 합니다.",
+   "ar": "الإجراءات لازم تكون بسيطة",
+   "bytes": 26112
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "ko-c1-day10-s06",
+   "ko": "불평등은 교육에서 시작됩니다.",
+   "ar": "عدم المساواة بيبدأ من التعليم",
+   "bytes": 40128
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "ko-c1-day10-s07",
+   "ko": "지역 간 격차도 큽니다.",
+   "ar": "الفروق بين المناطق كبيرة كمان",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "ko-c1-day10-s08",
+   "ko": "세대 간 형평성도 고려해야 합니다.",
+   "ar": "العدالة بين الأجيال لازم تتحسب",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "ko-c1-day10-s09",
+   "ko": "복지의 재원은 세금입니다.",
+   "ar": "تمويل الرفاه من الضرايب",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "ko-c1-day10-s10",
+   "ko": "국민의 동의가 필요합니다.",
+   "ar": "محتاج موافقة المواطنين",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "ko-c1-day10-s11",
+   "ko": "복지는 성장을 막지 않습니다.",
+   "ar": "الرفاه مش بيمنع النمو",
+   "bytes": 23232
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "ko-c1-day10-s12",
+   "ko": "오히려 사회를 안정시킵니다.",
+   "ar": "بالعكس بيستقر المجتمع",
+   "bytes": 22848
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "ko-c1-day10-s13",
+   "ko": "기업의 책임도 있습니다.",
+   "ar": "الشركات عندها مسؤولية كمان",
+   "bytes": 17472
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "ko-c1-day10-s14",
+   "ko": "사회적 대화가 필요합니다.",
+   "ar": "محتاجين حوار اجتماعي",
+   "bytes": 17472
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "ko-c1-day10-s15",
+   "ko": "저는 보편적 기본선을 지지합니다.",
+   "ar": "أنا بدعم حد أدنى شامل",
+   "bytes": 23232
+  }
+ ]
+}
