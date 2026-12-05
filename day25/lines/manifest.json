@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ko-c1-day25-s01",
+   "ko": "협력과 경쟁은 모두 필요합니다.",
+   "ar": "التعاون والمنافسة الاتنين مهمين",
+   "bytes": 44352
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ko-c1-day25-s02",
+   "ko": "지나친 경쟁은 신뢰를 해칩니다.",
+   "ar": "المنافسة الزيادة بتضر الثقة",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ko-c1-day25-s03",
+   "ko": "건전한 경쟁은 혁신을 만듭니다.",
+   "ar": "المنافسة الشريفة بتعمل ابتكار",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ko-c1-day25-s04",
+   "ko": "협력은 자원을 효율적으로 씁니다.",
+   "ar": "التعاون بيستخدم الموارد بكفاءة",
+   "bytes": 66432
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ko-c1-day25-s05",
+   "ko": "팀 내 경쟁은 조심해야 합니다.",
+   "ar": "المنافسة جوه الفريق محتاجة حذر",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ko-c1-day25-s06",
+   "ko": "평가 방식이 행동을 결정합니다.",
+   "ar": "طريقة التقييم بتحدد السلوك",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ko-c1-day25-s07",
+   "ko": "공동 목표를 분명히 하세요.",
+   "ar": "وضّح الهدف المشترك",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ko-c1-day25-s08",
+   "ko": "성과를 함께 나누는 것이 중요합니다.",
+   "ar": "المهم نتشارك النتايج",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ko-c1-day25-s09",
+   "ko": "신뢰가 없으면 협력은 오래 못 갑니다.",
+   "ar": "من غير ثقة التعاون مش بيكمل",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ko-c1-day25-s10",
+   "ko": "갈등이 생기면 빨리 다루세요.",
+   "ar": "لو حصل خلاف لازم نتعامل بسرعة",
+   "bytes": 33408
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "ko-c1-day25-s11",
+   "ko": "경쟁에서도 예의를 지켜야 합니다.",
+   "ar": "حتى في المنافسة لازم أدب",
+   "bytes": 211392
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "ko-c1-day25-s12",
+   "ko": "협력 경험은 학습 효과가 큽니다.",
+   "ar": "تجربة التعاون بتعلم كتير",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "ko-c1-day25-s13",
+   "ko": "조직 문화가 분위기를 만듭니다.",
+   "ar": "ثقافة المؤسسة بتعمل الجو",
+   "bytes": 25728
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "ko-c1-day25-s14",
+   "ko": "리더가 균형을 잡아야 합니다.",
+   "ar": "القائد لازم يوازن",
+   "bytes": 26688
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "ko-c1-day25-s15",
+   "ko": "저는 협력을 먼저 생각합니다.",
+   "ar": "أنا بفكر في التعاون الأول",
+   "bytes": 19584
+  }
+ ]
+}
