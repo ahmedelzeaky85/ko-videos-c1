@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ko-c1-day27-s01",
+   "ko": "갈등 중재에는 중립이 필요합니다.",
+   "ar": "الوساطة محتاجة حياد",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ko-c1-day27-s02",
+   "ko": "양쪽의 이야기를 공평하게 들어야 합니다.",
+   "ar": "لازم نسمع الطرفين بعدل",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ko-c1-day27-s03",
+   "ko": "감정이 높으면 대화가 어렵습니다.",
+   "ar": "لو المشاعر عالية الحوار صعب",
+   "bytes": 44544
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ko-c1-day27-s04",
+   "ko": "먼저 진정할 시간을 주세요.",
+   "ar": "الأول ندي وقت للهدوء",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ko-c1-day27-s05",
+   "ko": "사실관계를 정리하는 것이 좋습니다.",
+   "ar": "الأفضل نرتب الوقائع",
+   "bytes": 36288
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ko-c1-day27-s06",
+   "ko": "관심사를 확인하면 해결책이 보입니다.",
+   "ar": "لو عرفنا المصالح الحل بيبان",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ko-c1-day27-s07",
+   "ko": "입장보다 필요에 집중하세요.",
+   "ar": "ركز على الاحتياجات مش المواقف",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ko-c1-day27-s08",
+   "ko": "대안을 함께 만들면 수용도가 높아집니다.",
+   "ar": "لو عملنا الحلول مع بعض القبول بيزيد",
+   "bytes": 29568
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ko-c1-day27-s09",
+   "ko": "합의 내용을 기록해야 합니다.",
+   "ar": "لازم نكتب الاتفاق",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ko-c1-day27-s10",
+   "ko": "이행 여부를 확인해야 합니다.",
+   "ar": "لازم نتابع التنفيذ",
+   "bytes": 19392
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "ko-c1-day27-s11",
+   "ko": "중재자는 판단하지 않습니다.",
+   "ar": "الوسيط مش بيحكم",
+   "bytes": 62208
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "ko-c1-day27-s12",
+   "ko": "비밀 유지가 신뢰를 만듭니다.",
+   "ar": "السرية بتعمل ثقة",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "ko-c1-day27-s13",
+   "ko": "법적 절차와 다릅니다.",
+   "ar": "ده مختلف عن الإجراءات القانونية",
+   "bytes": 17472
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "ko-c1-day27-s14",
+   "ko": "시간이 걸려도 관계를 지킵니다.",
+   "ar": "بياخد وقت بس بيحفظ العلاقة",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "ko-c1-day27-s15",
+   "ko": "저는 중재 교육을 받아 봤습니다.",
+   "ar": "أنا خدت تدريب في الوساطة",
+   "bytes": 22848
+  }
+ ]
+}
