@@ -1,0 +1,168 @@
+{
+ "level": "c1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ko-c1-day24-s01",
+   "ko": "두 분 모두 이야기를 들어 주셔서 감사합니다.",
+   "ar": "شكراً للطرفين إنكم سمعتوا",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ko-c1-day24-s02",
+   "ko": "먼저 저희 입장을 말씀드리겠습니다.",
+   "ar": "الأول هقول موقفنا",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ko-c1-day24-s03",
+   "ko": "잠시만요. 서로 비난하지 않기로 했습니다.",
+   "ar": "لحظة. اتفقنا مفيش كلام جارح",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ko-c1-day24-s04",
+   "ko": "알겠습니다. 사실만 말씀드리겠습니다.",
+   "ar": "تمام. هقول الوقائع بس",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ko-c1-day24-s05",
+   "ko": "어떤 점이 문제였습니까?",
+   "ar": "إيه اللي كان المشكلة؟",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ko-c1-day24-s06",
+   "ko": "약속한 일정이 세 번 미뤄졌습니다.",
+   "ar": "الموعد اتأجل تلات مرات",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ko-c1-day24-s07",
+   "ko": "다른 쪽 이야기도 듣겠습니다.",
+   "ar": "هسمع الطرف التاني كمان",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ko-c1-day24-s08",
+   "ko": "일정이 밀린 것은 사실입니다.",
+   "ar": "صح، الموعد اتأخر",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ko-c1-day24-s09",
+   "ko": "다만 인력이 갑자기 줄었습니다.",
+   "ar": "بس الفريق قل فجأة",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ko-c1-day24-s10",
+   "ko": "그 상황을 상대에게 알렸습니까?",
+   "ar": "بلّغت الطرف التاني بالموقف؟",
+   "bytes": 21888
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "ko-c1-day24-s11",
+   "ko": "미리 알리지 못한 것이 잘못입니다.",
+   "ar": "غلطي إني مابلغتش بدري",
+   "bytes": 22848
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "ko-c1-day24-s12",
+   "ko": "상대는 어떻게 받아들입니까?",
+   "ar": "الطرف التاني بياخدها إزاي؟",
+   "bytes": 20352
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "ko-c1-day24-s13",
+   "ko": "사전에 알았다면 대응할 수 있었습니다.",
+   "ar": "لو عرفت بدري كنت قدرت أتعامل",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "ko-c1-day24-s14",
+   "ko": "양쪽 모두 이해할 부분이 있습니다.",
+   "ar": "في نقطة يفهمها الطرفين",
+   "bytes": 25728
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "ko-c1-day24-s15",
+   "ko": "앞으로 일정을 공유하겠습니다.",
+   "ar": "من دلوقتي هشارك الجدول",
+   "bytes": 19392
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "ko-c1-day24-s16",
+   "ko": "구체적으로 어떻게 하시겠습니까?",
+   "ar": "هتعمل ده إزاي بالتحديد؟",
+   "bytes": 21888
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "ko-c1-day24-s17",
+   "ko": "매주 진행 상황을 문서로 보내겠습니다.",
+   "ar": "هبعت تقدم أسبوعي مكتوب",
+   "bytes": 26112
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "ko-c1-day24-s18",
+   "ko": "그 정도면 받아들일 수 있습니다.",
+   "ar": "كده مقبول",
+   "bytes": 19008
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "ko-c1-day24-s19",
+   "ko": "합의 내용을 정리해서 보내 드리겠습니다.",
+   "ar": "هرتب الاتفاق وأبعته",
+   "bytes": 24192
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "ko-c1-day24-s20",
+   "ko": "감사합니다. 좋은 중재였습니다.",
+   "ar": "شكراً. وساطة كويسة",
+   "bytes": 22848
+  }
+ ]
+}
