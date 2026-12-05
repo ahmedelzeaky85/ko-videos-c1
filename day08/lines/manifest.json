@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ko-c1-day08-s01",
+   "ko": "창업은 위험과 기회가 함께 있습니다.",
+   "ar": "المشروع الجديد فيه خطر وفرصة",
+   "bytes": 38784
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ko-c1-day08-s02",
+   "ko": "문제를 정확히 정의하는 것이 출발점입니다.",
+   "ar": "تحديد المشكلة بدقة هو البداية",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ko-c1-day08-s03",
+   "ko": "고객의 필요를 확인해야 합니다.",
+   "ar": "لازم نتأكد من احتياج العميل",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ko-c1-day08-s04",
+   "ko": "작게 시작해서 검증합니다.",
+   "ar": "نبدأ صغير ونتأكد",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ko-c1-day08-s05",
+   "ko": "실패한 실험도 자산이 됩니다.",
+   "ar": "التجربة الفاشلة بتبقى رأس مال",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ko-c1-day08-s06",
+   "ko": "빠른 피드백이 중요합니다.",
+   "ar": "التقييم السريع مهم",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ko-c1-day08-s07",
+   "ko": "팀 구성이 성공을 좌우합니다.",
+   "ar": "تشكيل الفريق بيحدد النجاح",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ko-c1-day08-s08",
+   "ko": "역할과 책임이 분명해야 합니다.",
+   "ar": "الأدوار والمسؤوليات لازم تكون واضحة",
+   "bytes": 30144
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ko-c1-day08-s09",
+   "ko": "자금 계획을 세워야 합니다.",
+   "ar": "لازم خطة تمويل",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ko-c1-day08-s10",
+   "ko": "시장 규모를 확인해야 합니다.",
+   "ar": "لازم نتأكد من حجم السوق",
+   "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "ko-c1-day08-s11",
+   "ko": "경쟁자 분석도 필요합니다.",
+   "ar": "تحليل المنافسين مهم كمان",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "ko-c1-day08-s12",
+   "ko": "혁신은 기술만이 아닙니다.",
+   "ar": "الابتكار مش تقنية بس",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "ko-c1-day08-s13",
+   "ko": "업무 방식의 개선도 혁신입니다.",
+   "ar": "تحسين طريقة الشغل ابتكار كمان",
+   "bytes": 24192
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "ko-c1-day08-s14",
+   "ko": "실패를 두려워하면 아무것도 못 합니다.",
+   "ar": "لو خفت من الفشل مش هتعمل حاجة",
+   "bytes": 31104
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "ko-c1-day08-s15",
+   "ko": "저는 작은 서비스를 준비하고 있습니다.",
+   "ar": "أنا بجهز خدمة صغيرة",
+   "bytes": 18624
+  }
+ ]
+}
