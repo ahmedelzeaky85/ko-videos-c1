@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ko-c1-day05-s01",
+   "ko": "위기는 예고 없이 옵니다.",
+   "ar": "الأزمة بتيجي من غير إنذار",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ko-c1-day05-s02",
+   "ko": "미리 대비하는 것이 중요합니다.",
+   "ar": "الاستعداد المسبق مهم",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ko-c1-day05-s03",
+   "ko": "위기 대응 매뉴얼이 필요합니다.",
+   "ar": "محتاجين دليل للتعامل مع الأزمات",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ko-c1-day05-s04",
+   "ko": "초기 대응이 결과를 결정합니다.",
+   "ar": "الرد الأول بيحدد النتيجة",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ko-c1-day05-s05",
+   "ko": "정보를 신속하게 공유해야 합니다.",
+   "ar": "لازم نشارك المعلومات بسرعة",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ko-c1-day05-s06",
+   "ko": "소문은 더 큰 혼란을 만듭니다.",
+   "ar": "الشائعات بتزود اللخبطة",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ko-c1-day05-s07",
+   "ko": "공식 입장을 분명히 밝히세요.",
+   "ar": "وضح الموقف الرسمي",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ko-c1-day05-s08",
+   "ko": "책임 소재를 숨기면 신뢰를 잃습니다.",
+   "ar": "لو خبيت المسؤولية هتخسر الثقة",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ko-c1-day05-s09",
+   "ko": "피해자를 먼저 지원해야 합니다.",
+   "ar": "لازم ندعم المتضررين الأول",
+   "bytes": 63168
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ko-c1-day05-s10",
+   "ko": "원인을 분석해 재발을 막습니다.",
+   "ar": "نحلل السبب عشان مايتكررش",
+   "bytes": 35328
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "ko-c1-day05-s11",
+   "ko": "이해관계자와 소통해야 합니다.",
+   "ar": "لازم نتواصل مع كل الأطراف",
+   "bytes": 21504
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "ko-c1-day05-s12",
+   "ko": "언론 대응도 준비해야 합니다.",
+   "ar": "لازم نستعد للتعامل مع الإعلام",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "ko-c1-day05-s13",
+   "ko": "내부 직원에게도 알려야 합니다.",
+   "ar": "لازم نبلغ الموظفين كمان",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "ko-c1-day05-s14",
+   "ko": "위기 후 평가가 다음 대비를 만듭니다.",
+   "ar": "تقييم الأزمة بعدها بيجهز للجاية",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "ko-c1-day05-s15",
+   "ko": "저는 위기에서 침착함을 배웠습니다.",
+   "ar": "أنا اتعلمت الهدوء في الأزمات",
+   "bytes": 19584
+  }
+ ]
+}
