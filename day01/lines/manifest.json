@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "ko-c1-day01-s01",
+   "ko": "글을 쓸 때 논리적 구조가 중요합니다.",
+   "ar": "وقت الكتابة الهيكل المنطقي مهم",
+   "bytes": 30912
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "ko-c1-day01-s02",
+   "ko": "서론에서는 문제를 제시합니다.",
+   "ar": "في المقدمة بنعرض المشكلة",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "ko-c1-day01-s03",
+   "ko": "본론에서는 근거를 설명합니다.",
+   "ar": "في الموضوع بنشرح الأدلة",
+   "bytes": 27264
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "ko-c1-day01-s04",
+   "ko": "결론에서는 주장을 정리합니다.",
+   "ar": "في الخاتمة بنلخص الرأي",
+   "bytes": 19584
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "ko-c1-day01-s05",
+   "ko": "주장과 근거가 일치해야 합니다.",
+   "ar": "الرأي والدليل لازم يتفقوا",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "ko-c1-day01-s06",
+   "ko": "문장은 짧고 명확하게 쓰세요.",
+   "ar": "اكتب جمل قصيرة وواضحة",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "ko-c1-day01-s07",
+   "ko": "불필요한 표현은 삭제합니다.",
+   "ar": "احذف التعبيرات اللي مش لازمة",
+   "bytes": 19968
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "ko-c1-day01-s08",
+   "ko": "접속사를 적절히 사용하세요.",
+   "ar": "استخدم أدوات الربط بشكل مناسب",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "ko-c1-day01-s09",
+   "ko": "예시를 들면 설득력이 높아집니다.",
+   "ar": "الأمثلة بتزود الإقناع",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "ko-c1-day01-s10",
+   "ko": "반대 의견도 다루어야 합니다.",
+   "ar": "لازم نتناول الرأي المخالف كمان",
+   "bytes": 36864
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "ko-c1-day01-s11",
+   "ko": "통계 자료를 인용하면 신뢰가 생깁니다.",
+   "ar": "لو استشهدت بإحصاءات بتزيد الثقة",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "ko-c1-day01-s12",
+   "ko": "출처를 반드시 밝히세요.",
+   "ar": "اذكر المصدر أكيد",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "ko-c1-day01-s13",
+   "ko": "문단은 하나의 주제로 구성합니다.",
+   "ar": "كل فقرة تكون فكرة واحدة",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "ko-c1-day01-s14",
+   "ko": "퇴고를 여러 번 해야 완성됩니다.",
+   "ar": "لازم تراجع كذا مرة عشان تخلص",
+   "bytes": 24192
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "ko-c1-day01-s15",
+   "ko": "읽는 사람을 생각하며 써야 합니다.",
+   "ar": "اكتب وأنت فاكر القارئ",
+   "bytes": 25728
+  }
+ ]
+}
