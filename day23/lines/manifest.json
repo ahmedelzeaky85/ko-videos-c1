@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-c1-day23-s01",
+   "ko": "다문화 사회는 이미 현실입니다.",
+   "ar": "المجتمع متعدد الثقافات بقى واقع",
+   "bytes": 28608
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-c1-day23-s02",
+   "ko": "통합 정책이 필요합니다.",
+   "ar": "محتاجين سياسات اندماج",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-c1-day23-s03",
+   "ko": "언어 교육이 첫걸음입니다.",
+   "ar": "تعليم اللغة هو أول خطوة",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-c1-day23-s04",
+   "ko": "취업 지원도 함께 필요합니다.",
+   "ar": "دعم التوظيف مطلوب كمان",
+   "bytes": 30528
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-c1-day23-s05",
+   "ko": "차별을 막는 제도가 있어야 합니다.",
+   "ar": "لازم أنظمة تمنع التمييز",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-c1-day23-s06",
+   "ko": "인식 개선 교육이 중요합니다.",
+   "ar": "التوعية مهمة",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-c1-day23-s07",
+   "ko": "이주 배경 아동의 교육 지원이 필요합니다.",
+   "ar": "دعم تعليم أطفال المهاجرين ضروري",
+   "bytes": 31872
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-c1-day23-s08",
+   "ko": "행정 서비스 접근성을 높여야 합니다.",
+   "ar": "لازم تسهيل الخدمات الحكومية",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-c1-day23-s09",
+   "ko": "지역 사회의 역할이 큽니다.",
+   "ar": "دور المجتمع المحلي كبير",
+   "bytes": 31488
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-c1-day23-s10",
+   "ko": "이중 언어 능력은 자산입니다.",
+   "ar": "إتقان لغتين رأس مال",
+   "bytes": 24192
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "ko-c1-day23-s11",
+   "ko": "고정관념을 깨는 접촉이 필요합니다.",
+   "ar": "الاحتكاك المباشر بيكسر الأفكار المسبقة",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "ko-c1-day23-s12",
+   "ko": "미디어의 표현도 신중해야 합니다.",
+   "ar": "تعبير الإعلام لازم يكون حريص",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "ko-c1-day23-s13",
+   "ko": "상호 존중이 기본입니다.",
+   "ar": "الاحترام المتبادل هو الأساس",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "ko-c1-day23-s14",
+   "ko": "시간이 걸리지만 가능합니다.",
+   "ar": "بياخد وقت بس ممكن",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "ko-c1-day23-s15",
+   "ko": "저는 이웃과의 교류가 시작이라고 봅니다.",
+   "ar": "أنا شايف إن التواصل مع الجيران هو البداية",
+   "bytes": 27648
+  }
+ ]
+}
