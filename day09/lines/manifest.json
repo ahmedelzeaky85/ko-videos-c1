@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ko-c1-day09-s01",
+   "ko": "법은 사회 질서를 유지합니다.",
+   "ar": "القانون بيحفظ النظام",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ko-c1-day09-s02",
+   "ko": "하지만 법과 정의가 항상 일치하지는 않습니다.",
+   "ar": "بس القانون والعدالة مش دايماً متفقين",
+   "bytes": 37632
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ko-c1-day09-s03",
+   "ko": "모두에게 동등하게 적용되어야 합니다.",
+   "ar": "لازم يتطبق على الكل بالتساوي",
+   "bytes": 26688
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ko-c1-day09-s04",
+   "ko": "변호인의 도움은 권리입니다.",
+   "ar": "المساعدة القانونية حق",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ko-c1-day09-s05",
+   "ko": "재판은 공개되어야 합니다.",
+   "ar": "المحاكمة لازم تكون علنية",
+   "bytes": 22464
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ko-c1-day09-s06",
+   "ko": "판결의 이유가 설명되어야 합니다.",
+   "ar": "لازم يشرحوا سبب الحكم",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ko-c1-day09-s07",
+   "ko": "피해자 보호도 중요합니다.",
+   "ar": "حماية المتضرر مهم كمان",
+   "bytes": 17472
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ko-c1-day09-s08",
+   "ko": "처벌만으로는 해결되지 않습니다.",
+   "ar": "العقاب لوحده مش بيحل",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ko-c1-day09-s09",
+   "ko": "재범을 줄이는 정책이 필요합니다.",
+   "ar": "لازم سياسات تقلل التكرار",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ko-c1-day09-s10",
+   "ko": "법이 시대에 맞게 개정되어야 합니다.",
+   "ar": "القانون لازم يتعدل حسب العصر",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "ko-c1-day09-s11",
+   "ko": "차별을 막는 조항이 필요합니다.",
+   "ar": "لازم نصوص تمنع التمييز",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "ko-c1-day09-s12",
+   "ko": "정보 공개는 감시의 기본입니다.",
+   "ar": "نشر المعلومات أساس الرقابة",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "ko-c1-day09-s13",
+   "ko": "시민이 법을 이해해야 합니다.",
+   "ar": "المواطن لازم يفهم القانون",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "ko-c1-day09-s14",
+   "ko": "법률 상담을 받을 수 있어야 합니다.",
+   "ar": "لازم تتاح الاستشارة القانونية",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "ko-c1-day09-s15",
+   "ko": "저는 공정한 절차가 중요하다고 봅니다.",
+   "ar": "أنا شايف إن الإجراءات العادلة مهمة",
+   "bytes": 28992
+  }
+ ]
+}
