@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 14,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ko-c1-day14-s01",
+   "ko": "인구 고령화가 빠르게 진행되고 있습니다.",
+   "ar": "شيخوخة السكان بتتقدم بسرعة",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ko-c1-day14-s02",
+   "ko": "출산율이 계속 낮아지고 있습니다.",
+   "ar": "معدل المواليد بينخفض باستمرار",
+   "bytes": 21312
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ko-c1-day14-s03",
+   "ko": "생산 가능 인구가 줄어듭니다.",
+   "ar": "عدد اللي في سن العمل بيقل",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ko-c1-day14-s04",
+   "ko": "연금 제도의 지속 가능성이 문제입니다.",
+   "ar": "استمرار نظام المعاشات مشكلة",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ko-c1-day14-s05",
+   "ko": "의료비 부담도 커집니다.",
+   "ar": "تكلفة العلاج بتزيد كمان",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ko-c1-day14-s06",
+   "ko": "이민 정책을 논의해야 합니다.",
+   "ar": "لازم نناقش سياسة الهجرة",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ko-c1-day14-s07",
+   "ko": "돌봄 인력이 부족합니다.",
+   "ar": "في نقص في العاملين بالرعاية",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ko-c1-day14-s08",
+   "ko": "가족 구조가 변했습니다.",
+   "ar": "هيكل العيلة اتغير",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ko-c1-day14-s09",
+   "ko": "1인 가구가 늘었습니다.",
+   "ar": "الأسر الفردية زادت",
+   "bytes": 33024
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ko-c1-day14-s10",
+   "ko": "주거 정책도 맞춰야 합니다.",
+   "ar": "سياسات السكن لازم تتماشى",
+   "bytes": 65472
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "ko-c1-day14-s11",
+   "ko": "세대 간 연대가 필요합니다.",
+   "ar": "التضامن بين الأجيال ضروري",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "ko-c1-day14-s12",
+   "ko": "청년 고용을 늘려야 합니다.",
+   "ar": "لازم نزود توظيف الشباب",
+   "bytes": 18624
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "ko-c1-day14-s13",
+   "ko": "여성의 경력 단절을 줄여야 합니다.",
+   "ar": "لازم نقلل انقطاع مسار الستات",
+   "bytes": 23808
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "ko-c1-day14-s14",
+   "ko": "기술로 생산성을 높일 수 있습니다.",
+   "ar": "التقنية تقدر ترفع الإنتاجية",
+   "bytes": 27264
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "ko-c1-day14-s15",
+   "ko": "장기적 관점이 필요합니다.",
+   "ar": "محتاجين نظرة طويلة المدى",
+   "bytes": 19968
+  }
+ ]
+}
