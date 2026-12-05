@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ko-c1-day28-s01",
+   "ko": "미래 사회는 더 복잡해질 것입니다.",
+   "ar": "المجتمع المستقبلي هيبقى أعقد",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ko-c1-day28-s02",
+   "ko": "기술과 인간의 관계가 중요해집니다.",
+   "ar": "علاقة التقنية بالإنسان هتبقى أهم",
+   "bytes": 26112
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ko-c1-day28-s03",
+   "ko": "자동화가 확산될 것입니다.",
+   "ar": "الأتمتة هتنتشر",
+   "bytes": 30912
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ko-c1-day28-s04",
+   "ko": "새로운 직업이 계속 생깁니다.",
+   "ar": "وظايف جديدة هتفضل تظهر",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ko-c1-day28-s05",
+   "ko": "교육은 더 유연해질 것입니다.",
+   "ar": "التعليم هيبقى أمرن",
+   "bytes": 24768
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ko-c1-day28-s06",
+   "ko": "평생 학습이 일반화됩니다.",
+   "ar": "التعلم المستمر هيبقى عادي",
+   "bytes": 24384
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ko-c1-day28-s07",
+   "ko": "의료 기술이 수명을 늘립니다.",
+   "ar": "تقنيات العلاج بتطول العمر",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ko-c1-day28-s08",
+   "ko": "돌봄 수요도 늘어납니다.",
+   "ar": "الطلب على الرعاية هيزيد",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ko-c1-day28-s09",
+   "ko": "도시는 더 스마트해집니다.",
+   "ar": "المدن هتبقى أذكى",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ko-c1-day28-s10",
+   "ko": "에너지 전환이 가속화됩니다.",
+   "ar": "تحول الطاقة هيتسارع",
+   "bytes": 20928
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "ko-c1-day28-s11",
+   "ko": "국제 협력의 필요성이 커집니다.",
+   "ar": "الحاجة للتعاون الدولي هتزيد",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "ko-c1-day28-s12",
+   "ko": "불평등 문제는 계속 과제입니다.",
+   "ar": "مشكلة عدم المساواة هتفضل تحدي",
+   "bytes": 24384
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "ko-c1-day28-s13",
+   "ko": "윤리적 논의가 함께 필요합니다.",
+   "ar": "النقاش الأخلاقي مطلوب معاها",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "ko-c1-day28-s14",
+   "ko": "적응력이 핵심 역량입니다.",
+   "ar": "القدرة على التكيف هي المهارة الأساسية",
+   "bytes": 30912
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "ko-c1-day28-s15",
+   "ko": "저는 희망적으로 전망합니다.",
+   "ar": "أنا بتطلع للمستقبل بتفاؤل",
+   "bytes": 28224
+  }
+ ]
+}
